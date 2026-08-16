@@ -1,3 +1,5 @@
+
+
 # vue-tree
 
 ## 先来看下效果图
@@ -23,7 +25,7 @@ const Tree = require("v2-tree");
 |sources|数据结构|Array|[]|
 |handleClick|单击节点的回调函数|Function(data,parent,index)|-|
 |handleDblclick|双击节点的回调函数|Function(data,parent,index)|-|
-|handleAdd|添加节点的回调函数，注意如果是自定义弹框(showModal)，此回调无效|Function({params, obj, closeModalCallback})|-|
+|handleAdd|添加节点的回调函数，注意如果是自定义弹框(showModal)，此回调无效|Function({params, form, closeModalCallback})|-|
 |handleEdit|更改节点的回调函数，注意如果是自定义弹框(showModal)，此回调无效|Function({params, obj, closeModalCallback})|-|
 |handleRemove|删除节点的回调函数|Function(data, parent, index)|-|
 |handleShowModal|显示自定义添加节点弹框回调函数,必须要有具名插槽slot="modal"， type=add\|edit |Function(type, data, parent, index)|-|
